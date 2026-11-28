@@ -1,0 +1,13 @@
+name = "PokéFrontiers"
+author = "PokéFrontiers"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "2dc930665731002e9c5ba17cd7d52a5f131fb414ad87f3774ac69bf2b01f2405"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"

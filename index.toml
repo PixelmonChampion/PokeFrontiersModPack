@@ -1,0 +1,131 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "ecfcaa899e77a26a485478cf879ddd2504ff0a29b1f776ddeb7e5d719ed5a07c"
+metafile = true
+
+[[files]]
+file = "mods/better-ping-display-fabric.pw.toml"
+hash = "4200d9078b4ed57216d7788d364383658489d484493244a0a6c999d94693cb23"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "3477803c6a50d0599a9eb802fda14c098268bf27b0faeb16196d1362bfb5afd8"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon.pw.toml"
+hash = "9404cb1fff399728a3d145f1e8cbdd15770551aaa0403cd7659a91cd614bbadd"
+metafile = true
+
+[[files]]
+file = "mods/craftpresence.pw.toml"
+hash = "12a9677dc87598a006f92319b0d0080e20632f7d24281060cf44d0ae550b01af"
+metafile = true
+
+[[files]]
+file = "mods/emi.pw.toml"
+hash = "599624f44b6a442077efdc1fa982632f5deee22520b41e0b91d275df50cd2454"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "ee2352a7b37189273a9c4ecbd6372f5774361f286c58b2117a1e91ceb19b48af"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "6ea0e055d4126cb2180c230e31f91f023ddc7f6449ac3c2a776598ddd060e6fd"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "82781fff2cca36c7ea7e1640b3f37549d94c786c86ca337b286f4a00053d0482"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "2c465a48583e361059826bb639b08a52c08317812a3454b6472a68b6b3ae9d07"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "03b72b8a0aef1a1ceaa93b481c90bd9bd59925e27546e0dd927cc9724187cd2c"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "915dd8652c2ba6267d6b2385c9ffab4e53353397228b89d3df9f1d0e2536bca1"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "34d75daff8b8260780d97bbc2dc545739399df1d5ac304eeb2f80e23354cf3af"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "c546c9502ce8c4e7e2554ee3605de1bb8dc896aafad7054b58500c4e028174dc"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "424549346bf6fb124639b85aa7f62df7ab892e9d87e492a60fafffed26f29ed6"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "9dbf3f3d451a39b3553e09476ca67364998600aae0ff5a6ad6401e967911516b"
+metafile = true
+
+[[files]]
+file = "mods/prickle.pw.toml"
+hash = "2afef5f1ba602edf644cacc5921f44deec6e298447bdaa151c68883fce002c55"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "f4c2a8698a24a3af49f6873fe501c9e848c865e9e6ee3eced644a3b90d95caca"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "47789daa5c5167289cd8101bf3a896580ab26e004a3ef2c2286e660d1012a4b3"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "91872cec1311c9b3187accfc130ef74f280703e740a9cc621b1e35535fd8162c"
+metafile = true
+
+[[files]]
+file = "mods/tips.pw.toml"
+hash = "e506fd794ba857fad3dbaff2d7e71e696b5a059e9864cfb52fcd21988186d2ba"
+metafile = true
+
+[[files]]
+file = "mods/tooltipfix.pw.toml"
+hash = "7032e03691370161914ed318c0fab9d6e67cc61ea026edd6a379440db62c8f38"
+metafile = true
+
+[[files]]
+file = "mods/unilib.pw.toml"
+hash = "b1feb80999c4412e93d0ff25e155413e4d2eb44e7806229c9a44e1b0f8f5d5c2"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "c24676ee18d34e3a83712fde69f1fabf14d8f56b3f2a6c982415b05973ba940f"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "4942296bae91be7309025e4629c54bb673238abda1cf567e0a9947b9defcca3b"
+metafile = true
+
+[[files]]
+file = "mods/yosbr.pw.toml"
+hash = "11cd3f8f44c11456e44aa024333691d6c1bc8382490aaf3050a4c77dcd3fddd9"
+metafile = true
