@@ -1,6 +1,34 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/fancymenu/assets/background.png"
+hash = "68323ce51ac9331d1362767f212dac3f244f94e125ff7be8a885d17af97bf1e0"
+
+[[files]]
+file = "config/fancymenu/assets/newlogo.png"
+hash = "a839c4adb425f8948f2fe99459b52719c7605178524c189c7ac34b025f4da1ff"
+
+[[files]]
+file = "config/fancymenu/custom_gui_screens.txt"
+hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "f3af207c7dc4f958c39545e15b1d43fe1fa1a16312af95ba761c713faee45939"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen_layout.txt"
+hash = "ee327b83f42b30774730f2d7cb4a79c9f4a1c8a07d3aea475e68bc33f84ec454"
+
+[[files]]
+file = "config/fancymenu/customization/universal_layout.txt"
+hash = "263541f9d722275e9f779f952666b389d46c663b3ecf2809dd2eb186d3cc48a2"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "01384dc21b2674b9da92596efdefb1da87e0edf160ce97e8e815f0e065f93acf"
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "ecfcaa899e77a26a485478cf879ddd2504ff0a29b1f776ddeb7e5d719ed5a07c"
 metafile = true
