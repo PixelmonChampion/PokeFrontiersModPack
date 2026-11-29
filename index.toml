@@ -29,6 +29,10 @@ file = "config/fancymenu/options.txt"
 hash = "01384dc21b2674b9da92596efdefb1da87e0edf160ce97e8e815f0e065f93acf"
 
 [[files]]
+file = "config/modmenu.json"
+hash = "da922cb2cf44187d26b7e67233c36939fa95f2dbbb480d690a4c39528265a9c8"
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "ecfcaa899e77a26a485478cf879ddd2504ff0a29b1f776ddeb7e5d719ed5a07c"
 metafile = true
