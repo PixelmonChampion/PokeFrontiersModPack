@@ -18,7 +18,7 @@ hash = "f3af207c7dc4f958c39545e15b1d43fe1fa1a16312af95ba761c713faee45939"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "ee327b83f42b30774730f2d7cb4a79c9f4a1c8a07d3aea475e68bc33f84ec454"
+hash = "882a1345a467608ca340ef356b11963433562fcf1425f1aef031ef5e17375ad7"
 
 [[files]]
 file = "config/fancymenu/customization/universal_layout.txt"
@@ -31,6 +31,10 @@ hash = "01384dc21b2674b9da92596efdefb1da87e0edf160ce97e8e815f0e065f93acf"
 [[files]]
 file = "config/modmenu.json"
 hash = "da922cb2cf44187d26b7e67233c36939fa95f2dbbb480d690a4c39528265a9c8"
+
+[[files]]
+file = "config/yosbr/options.txt"
+hash = "b478caf2cfd2ab55ac991bc39d114bc0e0b2856d95eda92c2bbabe16fd3ff7ba"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -164,4 +168,9 @@ metafile = true
 [[files]]
 file = "mods/yosbr.pw.toml"
 hash = "11cd3f8f44c11456e44aa024333691d6c1bc8382490aaf3050a4c77dcd3fddd9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/pokefrontiers.pw.toml"
+hash = "8cb5b1d97ac864a46129c9694894c953be6cb30f4964e340836193b759ee096c"
 metafile = true

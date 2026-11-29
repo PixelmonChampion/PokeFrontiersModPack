@@ -1,0 +1,8 @@
+name = "PokéFrontiers resource pack"
+filename = "pokefrontiers.zip"
+side = "client"
+
+[download]
+url = "https://cdn.minepack.fr/pack/8bb140a8-0a6b-4c85-b4eb-76449bc10a11"
+hash-format = "sha1"
+hash = "c95955f0794e6f8e17b648e97429eee11963c655"
