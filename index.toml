@@ -118,7 +118,7 @@ metafile = true
 
 [[files]]
 file = "mods/pokefrontiers.jar"
-hash = "11dc9a9549a7c7e0efa1557195d94b4ec18b6ea09d37cc612aee74d73568467e"
+hash = "52a94f4b491809a9a635d42d252e43266873a7c1b3493fa4d97d57942a07ff0a"
 
 [[files]]
 file = "mods/prickle.pw.toml"
