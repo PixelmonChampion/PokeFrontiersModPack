@@ -156,16 +156,6 @@ hash = "b1feb80999c4412e93d0ff25e155413e4d2eb44e7806229c9a44e1b0f8f5d5c2"
 metafile = true
 
 [[files]]
-file = "mods/xaeros-minimap.pw.toml"
-hash = "c24676ee18d34e3a83712fde69f1fabf14d8f56b3f2a6c982415b05973ba940f"
-metafile = true
-
-[[files]]
-file = "mods/xaeros-world-map.pw.toml"
-hash = "4942296bae91be7309025e4629c54bb673238abda1cf567e0a9947b9defcca3b"
-metafile = true
-
-[[files]]
 file = "mods/yosbr.pw.toml"
 hash = "11cd3f8f44c11456e44aa024333691d6c1bc8382490aaf3050a4c77dcd3fddd9"
 metafile = true
