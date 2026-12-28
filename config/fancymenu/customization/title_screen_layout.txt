@@ -610,7 +610,7 @@ element {
 
 element {
   button_element_executable_block_identifier = 718ccfa0-a274-4569-a907-c7efa79825ff-1795971864114
-  [executable_action_instance:e9505dce-1523-4579-9123-69a0318958f7-1795972266456][action_type:joinserver] = 51.81.148.195:25591
+  [executable_action_instance:e9505dce-1523-4579-9123-69a0318958f7-1795972266456][action_type:joinserver] = dev.pokefrontiers.com
   [executable_block:718ccfa0-a274-4569-a907-c7efa79825ff-1795971864114][type:generic] = [executables:e9505dce-1523-4579-9123-69a0318958f7-1795972266456;]
   iconnormal = [source:location]cobblemon:textures/item/evolution/link_cable.png
   iconhovered = [source:location]cobblemon:textures/item/evolution/link_cable.png
@@ -619,6 +619,7 @@ element {
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   label = 
+  description = Straight to dev
   navigatable = true
   widget_active_state_requirement_container_identifier = d6ccff3b-2d0a-4f40-97be-2e7d49bc5bac-1795971864114
   [loading_requirement_container_meta:d6ccff3b-2d0a-4f40-97be-2e7d49bc5bac-1795971864114] = [groups:][instances:]
@@ -699,6 +700,96 @@ element {
 }
 
 element {
+  button_element_executable_block_identifier = 3b0c9f52-61d7-4c0e-9a55-2f8e7d10b6c4-1798499100000
+  [executable_action_instance:a4d27e18-0f3b-4b8e-8c61-5d92e3f7a106-1798499100000][action_type:joinserver] = test.pokefrontiers.com
+  [executable_block:3b0c9f52-61d7-4c0e-9a55-2f8e7d10b6c4-1798499100000][type:generic] = [executables:a4d27e18-0f3b-4b8e-8c61-5d92e3f7a106-1798499100000;]
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  label = Test
+  description = Straight to test%n%Only you two see this button
+  navigatable = true
+  widget_active_state_requirement_container_identifier = c81f5a6d-7e24-4d39-b0a2-94c6e1d8f37b-1798499100000
+  [loading_requirement_container_meta:c81f5a6d-7e24-4d39-b0a2-94c6e1d8f37b-1798499100000] = [groups:][instances:]
+  is_template = false
+  template_apply_width = false
+  template_apply_height = false
+  template_apply_posx = false
+  template_apply_posy = false
+  template_apply_opacity = false
+  template_apply_visibility = false
+  template_apply_label = false
+  template_share_with = buttons
+  nine_slice_slider_handle = false
+  element_type = custom_button
+  instance_identifier = e6930b7c-2a58-41fd-a7c4-08b1f5d62e9a-1798499100000
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 951
+  auto_sizing_base_gui_scale = 3
+  auto_sizing_base_gui_width = 640
+  auto_sizing_base_gui_height = 317
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = 103
+  y = 17
+  width = 34
+  height = 20
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 5f7e2d94-b816-4a03-93de-7c20a9f4e851-1798499100000
+  [loading_requirement_container_meta:5f7e2d94-b816-4a03-93de-7c20a9f4e851-1798499100000] = [groups:][instances:0d5b8e37-94fa-4c12-8b6d-e3a71f0c5d28-1798499100000;]
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][req_id:0d5b8e37-94fa-4c12-8b6d-e3a71f0c5d28-1798499100000] = ["mode":"contains","text":"|HUNTER__SCOUTI|PixelmonChampion|","compare_with":"|{"placeholder":"playername"}|"]$
+  enable_parallax = false
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  advanced_rotation_mode = false
+  advanced_vertical_tilt_mode = false
+  advanced_horizontal_tilt_mode = false
+  should_be_affected_by_decoration_overlays = true
+  in_editor_color = #FFC800FF
+  advanced_posx = -2147483648
+  advanced_posy = -2147483648
+  advanced_width = -2147483648
+  advanced_height = -2147483648
+  stretch_x = false
+  stretch_y = false
+  appearance_delay_seconds = 1.0
+  disappearance_delay_seconds = 1.0
+  fade_in_speed = 1.0
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  rotation_degrees = 0.0
+  advanced_rotation_degrees = 0.0
+  vertical_tilt_degrees = 0.0
+  advanced_vertical_tilt_degrees = 0.0
+  horizontal_tilt_degrees = 0.0
+  advanced_horizontal_tilt_degrees = 0.0
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
+  label_scale = 1.0
+  label_alignment = centered
+  label_shadow = true
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
+}
+
+element {
   button_element_executable_block_identifier = 718ccfa0-a274-4569-a907-c7efa79825ff-1795971864114
   [executable_action_instance:96a6bfd6-7ed1-4c06-a686-78552b208486-1795972055357][action_type:joinserver] = play.pokefrontiers.com
   [executable_block:718ccfa0-a274-4569-a907-c7efa79825ff-1795971864114][type:generic] = [executables:96a6bfd6-7ed1-4c06-a686-78552b208486-1795972055357;]
@@ -707,6 +798,7 @@ element {
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   label = Play PokéFrontiers 
+  description = Goes to the lobby
   navigatable = true
   widget_active_state_requirement_container_identifier = d6ccff3b-2d0a-4f40-97be-2e7d49bc5bac-1795971864114
   [loading_requirement_container_meta:d6ccff3b-2d0a-4f40-97be-2e7d49bc5bac-1795971864114] = [groups:][instances:]
