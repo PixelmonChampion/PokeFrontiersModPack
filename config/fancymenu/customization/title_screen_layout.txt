@@ -619,7 +619,6 @@ element {
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   label = 
-  description = Straight to dev
   navigatable = true
   widget_active_state_requirement_container_identifier = d6ccff3b-2d0a-4f40-97be-2e7d49bc5bac-1795971864114
   [loading_requirement_container_meta:d6ccff3b-2d0a-4f40-97be-2e7d49bc5bac-1795971864114] = [groups:][instances:]
@@ -708,7 +707,6 @@ element {
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   label = Test
-  description = Straight to test%n%Only you two see this button
   navigatable = true
   widget_active_state_requirement_container_identifier = c81f5a6d-7e24-4d39-b0a2-94c6e1d8f37b-1798499100000
   [loading_requirement_container_meta:c81f5a6d-7e24-4d39-b0a2-94c6e1d8f37b-1798499100000] = [groups:][instances:]
@@ -798,7 +796,6 @@ element {
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   label = Play PokéFrontiers 
-  description = Goes to the lobby
   navigatable = true
   widget_active_state_requirement_container_identifier = d6ccff3b-2d0a-4f40-97be-2e7d49bc5bac-1795971864114
   [loading_requirement_container_meta:d6ccff3b-2d0a-4f40-97be-2e7d49bc5bac-1795971864114] = [groups:][instances:]
